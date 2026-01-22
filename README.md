@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/images/logo.png" alt="MovieApp Logo" width="120" height="120" />
 
-  <h1>MovieApp</h1>
+  <h1>Flixora</h1>
 
   <p>A React Native (Expo) movie browsing app with search, saved items, and detailed views.</p>
 
@@ -27,7 +27,7 @@
 
 ## Overview
 
-MovieApp is a clean, tab-based movie browsing experience built with Expo Router. It focuses on fast navigation, reusable UI components, and a modern mobile layout.
+Flixora is a clean, tab-based movie browsing experience built with Expo Router. It focuses on fast navigation, reusable UI components, and a modern mobile layout.
 
 ## Features
 
